@@ -1,0 +1,22 @@
+# Keil uVision build outputs & local user settings
+MDK-ARM/DroneFC_L476RG/
+MDK-ARM/RTE/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/*.scvd
+MDK-ARM/*.bak
+MDK-ARM/*.dep
+MDK-ARM/JLinkSettings.ini
+
+# General build artifacts
+*.o
+*.d
+*.axf
+*.build_log.htm
+*.htm
+*.lnp
+*.map
+*.elf
+*.bin
+*.hex
+*.list
