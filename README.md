@@ -2,10 +2,6 @@
 
 Deterministic 250 Hz quadcopter flight controller firmware built on the **STM32 NUCLEO-L476RG** (ARM Cortex-M4, 80 MHz) for the Embedded Systems Complex Engineering Problem (CEP) at GIK Institute.
 
-**Team Members:**
-- Mohammad Abdullah (2023324)
-- M Rayan Ur Rehman Khan (2023281)
-- Ali Husnain Tariq (2023097)
 
 ![Quadcopter Prototype](Docs/img1.jpeg)
 
