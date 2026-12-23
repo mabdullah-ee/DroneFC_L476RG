@@ -1,6 +1,6 @@
 # Real-Time Quadcopter Flight Controller Using STM32 NUCLEO-L476RG
 
-Deterministic 250 Hz quadcopter flight controller firmware built on the **STM32 NUCLEO-L476RG** (ARM Cortex-M4, 80 MHz).
+Deterministic 250 Hz quadcopter flight controller firmware built on  **STM32 NUCLEO-L476RG** (ARM Cortex-M4, 80 MHz).
 
 
 ![Quadcopter Prototype](Docs/img1.jpeg.jpeg)
